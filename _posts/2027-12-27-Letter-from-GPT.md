@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "来自GPT的一封信年终总结"
-date: 2026-08-30
+date: 2026-12-27
 category: [thinking] #One, more categories or no at all.
 ---
 写给2026年即将结束的你
